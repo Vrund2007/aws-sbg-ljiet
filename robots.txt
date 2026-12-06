@@ -1,5 +1,5 @@
 # robots.txt for AWS Student Builder Group - LJIET Chapter
-# Production URL: https://ljawswebsite.github.io/aws-sbg-ljiet/
+# Production URL: https://ljawswebsite.github.io/
 
 User-agent: *
 Allow: /
@@ -10,4 +10,4 @@ Allow: /style.css
 Allow: /script.js
 
 # Sitemap location
-Sitemap: https://ljawswebsite.github.io/aws-sbg-ljiet/sitemap.xml
+Sitemap: https://ljawswebsite.github.io/sitemap.xml
